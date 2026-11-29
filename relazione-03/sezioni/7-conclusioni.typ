@@ -1,3 +1,7 @@
 = Conclusioni e discussione
 
-todo
+Il Signal Protocol, nella sua realizzazione su WhatsApp e Signal, costituisce oggi lo standard de facto per la messaggistica cifrata end-to-end su scala globale. L'analisi tecnica ha mostrato come il Double Ratchet con X3DH garantisca confidenzialità, integrità, autenticazione reciproca, forward secrecy e post-compromise security nel modello a due partecipanti, con validazione formale da @cohn-gordon-2020. I casi reali e l'analisi degli impatti (Sez. 5) hanno però evidenziato che la sicurezza effettiva dipende da fattori che il protocollo core non copre: metadati e analisi del traffico, backup cloud opzionali, verifica out-of-band dell'identità, superfici di attacco lato client (es. CVE-2019-3568), limiti delle chat di gruppo (@rosler-2018), e il fattore umano.
+
+Le mitigazioni tecniche riducono la superficie residua ma non la annullano. Due fronti aperti meritano attenzione: la migrazione a primitivi post-quantum (il Double Ratchet classico è vulnerabile ad attacchi "harvest now, decrypt later", @signal-doubleratchet) e l'estensione formale delle garanzie alle dinamiche di gruppo.
+
+Per un uso consapevole, l'utente o l'organizzazione dovrebbe: (a) abilitare backup E2EE dove disponibili e custodire le chiavi di recupero; (b) verificare i safety number per contatti sensibili; (c) mantenere dispositivi e app aggiornati; (d) considerare che l'E2EE protegge il canale, non l'endpoint né il comportamento dei partecipanti. La crittografia è una condizione necessaria, non sufficiente, per la sicurezza delle comunicazioni.
