@@ -46,10 +46,10 @@ signal-safety-number:
 
 whatsapp-whitepaper-2023:
   type: report
-  title: "WhatsApp Encryption Overview: Technical white paper (versione 7)"
+  title: "WhatsApp Encryption Overview: Technical white paper (versione 10)"
   author: WhatsApp
   organization: "WhatsApp LLC"
-  date: 2023-09-27
+  date: 2026-10-30
   url: "https://www.whatsapp.com/security/WhatsApp-Security-Whitepaper.pdf"
   urldate: 2026-11-25
 
