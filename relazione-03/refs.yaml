@@ -186,3 +186,19 @@ signal-pqxdh-2023:
   date: 2023-05-24
   url: "https://signal.org/docs/specifications/pqxdh/"
   urldate: 2026-11-30
+
+signal-registration-lock:
+  type: web
+  title: "Registration Lock"
+  author: "Signal Support"
+  organization: "Signal Messenger"
+  url: "https://support.signal.org/hc/en-us/articles/360007059792-Registration-Lock"
+  urldate: 2026-11-30
+
+whatsapp-two-step-verification:
+  type: web
+  title: "About registration and two-step verification"
+  author: "WhatsApp Help Center"
+  organization: "WhatsApp"
+  url: "https://faq.whatsapp.com/506595211487528"
+  urldate: 2026-11-30
