@@ -1,110 +1,48 @@
 = Conseguenze e impatti
 
-== Impatto sulle proprietà di sicurezza
+== Effetti sugli utenti e sulle organizzazioni
 
-Dal punto di vista del Cyber Risk Management, gli asset
-da proteggere non comprendono soltanto il contenuto dei
-messaggi, ma anche l'identità degli interlocutori, la
-cronologia delle conversazioni e le informazioni associate
-alle comunicazioni.
+La cifratura end-to-end riduce l'esposizione del contenuto durante la trasmissione, ma il livello di protezione effettivo dipende anche da ciò che accade ai dispositivi, agli account e alle copie archiviate. I casi esaminati nella sezione precedente mostrano come un problema in uno di questi elementi possa produrre conseguenze anche senza una violazione dell'algoritmo crittografico.
 
-Come evidenziato dal caso Pegasus, la compromissione
-di un dispositivo può consentire l'accesso a informazioni
-personali e aziendali, con possibili conseguenze economiche,
-reputazionali e sulla privacy degli utenti.
+La compromissione di un dispositivo può esporre messaggi e informazioni personali quando sono accessibili all'utente. Per un'organizzazione, lo stesso evento può coinvolgere comunicazioni di lavoro, dati riservati e rapporti con clienti o collaboratori. Ne derivano rischi per la riservatezza, la reputazione e, nei casi più gravi, la continuità delle attività.
 
-Il caso Twilio mostra invece come la compromissione del
-processo di registrazione di un account possa favorire
-l'impersonificazione dell'utente, facilitando frodi e
-ulteriori attacchi di ingegneria sociale.
+La registrazione non autorizzata di un account incide invece sull'identità percepita dagli interlocutori: messaggi inviati dal profilo compromesso possono essere attribuiti alla persona legittima e favorire frodi o ulteriori tentativi di ingegneria sociale. L'episodio Signal-Twilio descritto nella sezione 4 mostra inoltre che la compromissione dell'account non comporta necessariamente l'accesso alla cronologia preesistente @signal-twilio-2022.
 
-Anche proprietà avanzate come la _forward secrecy_ e
-la _post-compromise security_ devono essere interpretate
-in relazione al modello di minaccia. La prima non
-impedisce l'accesso ai messaggi già decifrati e conservati
-sul dispositivo; la seconda consente di recuperare la
-sicurezza delle comunicazioni future soltanto quando
-l'attaccante non ha più accesso allo stato crittografico
-e vengono introdotti nuovi segreti non compromessi
-@signal-double-ratchet.
+Anche senza leggere il contenuto, le informazioni associate alle comunicazioni possono rivelare contatti, frequenza dei rapporti e abitudini. L'entità dell'esposizione dipende dai dati effettivamente raccolti e conservati dal servizio: la risposta di Signal alla richiesta giudiziaria del 2016 è un esempio di come la minimizzazione dei dati possa limitarla @signal-subpoena-2016.
 
-== Esposizione dei metadati e dei backup
-
-La cifratura end-to-end protegge il contenuto delle
-comunicazioni, ma non garantisce automaticamente la
-riservatezza dei metadati. Informazioni quali indirizzi
-IP, orari di connessione e identificativi degli account,
-quando disponibili, possono contribuire a ricostruire
-le abitudini e le relazioni sociali degli utenti.
-
-Il caso della richiesta giudiziaria ricevuta da Signal
-nel 2016 evidenzia come la minimizzazione dei dati
-conservati dal fornitore possa limitare questa forma
-di esposizione @signal-subpoena-2016.
-
-Un ulteriore elemento di rischio è rappresentato dai
-backup delle conversazioni. Una copia archiviata nel
-cloud senza garanzie di protezione equivalenti a quelle
-del canale di comunicazione può introdurre un percorso
-alternativo di accesso ai messaggi.
-
-Nel 2021 WhatsApp ha introdotto la possibilità di
-proteggere i backup mediante cifratura end-to-end.
-La riservatezza della cronologia dipende quindi anche
-dalla configurazione del sistema di archiviazione
-@whatsapp-backups-2021.
+Infine, una copia di backup accessibile senza protezioni equivalenti a quelle della conversazione può esporre la cronologia archiviata. In questo caso la riservatezza dipende anche dalle impostazioni scelte dall'utente e dalla protezione dell'account cloud @whatsapp-backups-2021.
 
 == Valutazione del rischio residuo
 
-Nonostante l'impiego di protocolli crittografici avanzati,
-permangono rischi legati a componenti e processi esterni
-al protocollo stesso.
-
-La seguente tabella sintetizza i principali scenari
-individuati, associandoli alle condizioni di rischio
-e agli asset o alle proprietà di sicurezza coinvolti.
+La tabella riassume gli impatti che possono permanere quando il rischio si sposta dal canale cifrato ai dispositivi, agli account, ai metadati o agli archivi.
 
 #figure(
   table(
-    columns: (1fr, 1.3fr, 1.2fr),
+    columns: (1fr, 1.4fr, 1.2fr),
     inset: 8pt,
     align: left + horizon,
     table.header(
       [*Scenario*],
-      [*Condizione di rischio*],
-      [*Asset o proprietà esposta*],
+      [*Possibile impatto*],
+      [*Aspetto coinvolto*],
     ),
-    [Compromissione dell'endpoint],
-    [Accesso non autorizzato al dispositivo],
-    [Riservatezza e integrità dei messaggi],
+    [Compromissione del dispositivo],
+    [Esposizione di messaggi e dati disponibili sul dispositivo],
+    [Riservatezza e integrità],
 
-    [Compromissione dell'account],
-    [Registrazione non autorizzata],
-    [Identità e autenticità dell'interlocutore],
+    [Registrazione non autorizzata dell'account],
+    [Impersonificazione e invio o ricezione di nuovi messaggi],
+    [Identità e autenticità],
 
     [Esposizione dei metadati],
-    [Raccolta o osservazione delle informazioni
-    associate alle comunicazioni],
-    [Privacy degli utenti],
+    [Ricostruzione di relazioni e abitudini di comunicazione],
+    [Privacy],
 
     [Accesso ai backup],
-    [Protezione insufficiente delle copie archiviate],
-    [Riservatezza della cronologia],
+    [Esposizione della cronologia archiviata],
+    [Riservatezza],
   ),
-  caption: [
-    Principali scenari di rischio residuo nelle
-    applicazioni di messaggistica end-to-end.
-  ],
+  caption: [Principali impatti dei rischi residui nelle applicazioni di messaggistica end-to-end.],
 )
 
-La tabella rappresenta un'analisi qualitativa delle
-condizioni di esposizione e non una stima statistica
-della probabilità degli attacchi.
-
-I casi analizzati mostrano quindi che la cifratura
-end-to-end riduce specifiche categorie di minacce,
-senza eliminare completamente il rischio informatico.
-Una valutazione complessiva deve considerare l'intero
-ciclo di vita delle informazioni, dalla generazione
-del messaggio alla sua eventuale archiviazione,
-includendo dispositivi, account e servizi esterni.
+La tabella offre una sintesi qualitativa e non stima la probabilità dei singoli eventi. Nel complesso, la cifratura end-to-end protegge una parte essenziale della comunicazione, ma non annulla gli effetti di una compromissione che raggiunga il dispositivo, l'account o una copia archiviata. La valutazione del rischio deve quindi considerare l'intero percorso delle informazioni, dalla comunicazione alla conservazione.
