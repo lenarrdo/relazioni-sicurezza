@@ -8,7 +8,7 @@ Come evidenziato in @sez:analisi-tecnica, lo scambio X3DH instaura un canale cif
 
 Parallelamente, per mitigare il rischio di compromissione dell'account emerso nel caso Twilio #sym.dash.em dove l'intercettazione dei codici SMS consente la registrazione non autorizzata di un nuovo dispositivo #sym.dash.em è indispensabile abilitare il blocco della registrazione (*Registration Lock* su Signal) o la verifica in due passaggi (PIN a sei cifre su WhatsApp). L'aggiunta di un secondo fattore basato sulla conoscenza impedisce il dirottamento dell'identità anche qualora l'attaccante riesca a prendere il controllo del numero telefonico o del canale SMS.
 
-== Protezione dei dati a riposo, dell'endpoint e dei metadati
+== Protezione dei dati a riposo e dell'endpoint
 
 La cifratura end-to-end protegge i dati in transito ma non si estende automaticamente ai dati memorizzati (at rest) sui servizi cloud di terze parti. I backup tradizionali su Google Drive, per esempio, sono cifrati con chiavi gestite dai rispettivi fornitori, risultando quindi accessibili al provider o a terzi autorizzati @proton-drive-google-2023. Per estendere le garanzie end-to-end alla cronologia delle conversazioni è necessario abilitare esplicitamente i backup cifrati, scegliendo tra due modelli di gestione delle chiavi @whatsapp-backups-2021:
 
