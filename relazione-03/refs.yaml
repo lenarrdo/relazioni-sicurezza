@@ -1,5 +1,31 @@
-# Bibliografia del secondo elaborato. Fonti verificate il 2026-11-04.
-# Usare @chiave direttamente nei file .typ, ad esempio @apple-faceid-2024.
+# Bibliografia del terzo elaborato. Fonti individuate il 2026-11-25 (da verificare con lettura diretta prima della consegna).
+# Usare @chiave direttamente nei file .typ, ad esempio @signal-x3dh-2016.
+
+signal-docs:
+  type: web
+  title: "Technical information"
+  author: "Signal Messenger"
+  organization: "Signal"
+  url: "https://signal.org/docs/"
+  urldate: 2026-11-25
+
+signal-x3dh-2016:
+  type: web
+  title: "The X3DH Key Agreement Protocol"
+  author: ["Moxie Marlinspike", "Trevor Perrin"]
+  organization: "Signal"
+  date: 2016-11-04
+  url: "https://signal.org/docs/specifications/x3dh/"
+  urldate: 2026-11-25
+
+signal-doubleratchet:
+  type: web
+  title: "The Double Ratchet Algorithm"
+  author: ["Trevor Perrin", "Moxie Marlinspike"]
+  organization: "Signal"
+  date: 2025-11-04
+  url: "https://signal.org/docs/specifications/doubleratchet/"
+  urldate: 2026-11-25
 
 nvd-whatsapp-2019:
   type: web
