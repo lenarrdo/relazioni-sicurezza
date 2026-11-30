@@ -1,6 +1,6 @@
 = Casi reali ed esempi noti
 
-== WhatsApp e lo spyware Pegasus
+== WhatsApp e lo spyware Pegasus <sez:whatsapp-pegasus>
 
 Nel maggio 2019 è stata individuata una vulnerabilità di tipo
 _buffer overflow_ nel componente di WhatsApp responsabile
@@ -23,7 +23,7 @@ Double Ratchet, ma evidenzia la distinzione tra sicurezza
 del protocollo crittografico e sicurezza dell'_endpoint_,
 ossia del dispositivo utilizzato per comunicare.
 
-== Signal e la compromissione di Twilio
+== Signal e la compromissione di Twilio <sez:signal-twilio>
 
 Nell'agosto 2022 Signal comunicò che un attacco di
 _phishing_ ai danni di Twilio, fornitore del servizio

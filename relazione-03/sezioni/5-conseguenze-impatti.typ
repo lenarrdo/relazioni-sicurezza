@@ -1,4 +1,4 @@
-= Conseguenze e impatti
+= Conseguenze e impatti <sez:conseguenze-impatti>
 
 == Effetti sugli utenti e sulle organizzazioni
 

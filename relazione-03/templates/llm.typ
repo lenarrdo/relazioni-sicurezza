@@ -6,11 +6,11 @@
 
     #list(..sections)
 
-    === Modello utilizzato
+    #heading(level: 3, outlined: false)[Modello utilizzato]
 
     #model-type
 
-    === Modalità di utilizzo
+    #heading(level: 3, outlined: false)[Modalità di utilizzo]
 
     #body
   ]

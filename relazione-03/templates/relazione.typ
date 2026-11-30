@@ -28,8 +28,8 @@
   university-logo: "polito-logo.svg",
   course: "Sicurezza dei Sistemi Informativi",
   team-name: "WannaCry",
-  llm-usage: "../utilizzo-llm/utilizzo-llm.typ",
-  bib-file: "../refs.yaml",
+  llm-usage: "/utilizzo-llm/utilizzo-llm.typ",
+  bib-file: "/refs.yaml",
   body,
 ) = {
   set page(
@@ -89,6 +89,16 @@
   set par(justify: true)
   set heading(numbering: "1.")
   show figure: align.with(center)
+
+  show table: set table(
+    stroke: (x, y) => (
+      x: none,
+      bottom: 0.8pt + black,
+      top: if y == 0 { 0.8pt + black } else if y == 1 { 0.4pt + black } else {
+        0pt
+      },
+    ),
+  )
 
   body
 

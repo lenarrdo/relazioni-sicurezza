@@ -1,8 +1,6 @@
 #import "templates/relazione.typ": *
 
-#show: relazione.with(
-  title: "Messaggistica con cifratura end-to-end",
-)
+#show: relazione.with(title: "Messaggistica con cifratura end-to-end")
 
 #include "sezioni/1-introduzione.typ"
 #include "sezioni/2-descrizione.typ"
