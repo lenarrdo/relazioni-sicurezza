@@ -1,4 +1,4 @@
-= Conseguenze e impatti
+= Conseguenze e impatti <sez:conseguenze-impatti>
 
 == Impatto sulle proprietà di sicurezza
 
@@ -70,9 +70,7 @@ e agli asset o alle proprietà di sicurezza coinvolti.
     inset: 8pt,
     align: left + horizon,
     table.header(
-      [*Scenario*],
-      [*Condizione di rischio*],
-      [*Asset o proprietà esposta*],
+      [*Scenario*], [*Condizione di rischio*], [*Asset o proprietà esposta*]
     ),
     [Compromissione dell'endpoint],
     [Accesso non autorizzato al dispositivo],
@@ -84,7 +82,7 @@ e agli asset o alle proprietà di sicurezza coinvolti.
 
     [Esposizione dei metadati],
     [Raccolta o osservazione delle informazioni
-    associate alle comunicazioni],
+      associate alle comunicazioni],
     [Privacy degli utenti],
 
     [Accesso ai backup],

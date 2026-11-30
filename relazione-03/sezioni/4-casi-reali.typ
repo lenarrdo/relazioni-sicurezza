@@ -1,6 +1,6 @@
 = Casi reali ed esempi noti
 
-== WhatsApp e lo spyware Pegasus
+== WhatsApp e lo spyware Pegasus <sez:whatsapp-pegasus>
 
 Nel maggio 2019 è stata individuata una vulnerabilità di tipo
 _buffer overflow_ nel componente di WhatsApp responsabile
