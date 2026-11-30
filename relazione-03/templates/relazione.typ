@@ -87,7 +87,7 @@
   pagebreak()
 
   set par(justify: true)
-  set heading(numbering: "1.")
+  set heading(numbering: "1.1")
   show figure: align.with(center)
 
   show table: set table(
