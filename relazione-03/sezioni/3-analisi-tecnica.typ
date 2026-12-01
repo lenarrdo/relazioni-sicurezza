@@ -1,10 +1,11 @@
 = Analisi tecnica e superfici di attacco <sez:analisi-tecnica>
 
-== Instaurazione della sessione: X3DH
+== Instaurazione della sessione: X3DH <sez:x3dh>
 
 Signal e WhatsApp condividono lo stesso meccanismo crittografico, il "Signal Protocol" @whatsapp-whitepaper-2023. L'obiettivo è instaurare un canale sicuro tra due utenti, anche quando uno dei due è offline.
 
 Una sessione sicura nasce con l'accordo di chiave X3DH (Extended Triple Diffie-Hellman) @signal-x3dh-2016: ogni utente pubblica sul server:
+
 - una chiave pubblica di identità a lunga durata;
 - una prechiave firmata, soggetta a rotazione periodica;
 - un insieme di prechiavi monouso, ciascuna usata per aprire una sola sessione e poi cancellata dal server.

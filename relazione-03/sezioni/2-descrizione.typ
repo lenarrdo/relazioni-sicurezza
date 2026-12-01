@@ -23,19 +23,40 @@ Ne segue il modello di minaccia (@fig:percorso-e2ee), con quattro attaccanti in 
     let ink = luma(60)
     let pub = rgb("#1a5fb4")
     let keyicon(col) = box(width: 9pt, height: 5pt, baseline: 0.5pt, {
-      place(left + horizon, circle(radius: 1.7pt, stroke: 0.7pt + col, fill: none))
+      place(left + horizon, circle(
+        radius: 1.7pt,
+        stroke: 0.7pt + col,
+        fill: none,
+      ))
       place(left + horizon, dx: 3.4pt, line(length: 5.4pt, stroke: 0.7pt + col))
-      place(left + horizon, dx: 6.2pt, dy: 1.2pt, line(angle: 90deg, length: 1.6pt, stroke: 0.7pt + col))
-      place(left + horizon, dx: 8pt, dy: 1.2pt, line(angle: 90deg, length: 1.6pt, stroke: 0.7pt + col))
+      place(left + horizon, dx: 6.2pt, dy: 1.2pt, line(
+        angle: 90deg,
+        length: 1.6pt,
+        stroke: 0.7pt + col,
+      ))
+      place(left + horizon, dx: 8pt, dy: 1.2pt, line(
+        angle: 90deg,
+        length: 1.6pt,
+        stroke: 0.7pt + col,
+      ))
     })
-    let chip(t, col) = box(inset: (x: 3pt, y: 1.5pt), radius: 2pt, fill: col.lighten(85%), stroke: 0.5pt + col, {
-      keyicon(col)
-      h(2pt)
-      text(size: 6.5pt, fill: col, weight: "bold", t)
-    })
+    let chip(t, col) = box(
+      inset: (x: 3pt, y: 1.5pt),
+      radius: 2pt,
+      fill: col.lighten(85%),
+      stroke: 0.5pt + col,
+      {
+        keyicon(col)
+        h(2pt)
+        text(size: 6.5pt, fill: col, weight: "bold", t)
+      },
+    )
     let mark(n) = box(
       baseline: 20%,
-      circle(radius: 5pt, fill: risk, stroke: none, align(center + horizon, text(size: 7pt, weight: "bold", fill: white, str(n)))),
+      circle(radius: 5pt, fill: risk, stroke: none, align(
+        center + horizon,
+        text(size: 7pt, weight: "bold", fill: white, str(n)),
+      )),
     )
     let node(title, sub, marks: (), keys: ()) = block(
       width: 100%,
@@ -61,8 +82,18 @@ Ne segue il modello di minaccia (@fig:percorso-e2ee), con quattro attaccanti in 
       spacing: 2pt,
       text(size: 6.5pt, fill: col, weight: "bold", label),
       box(width: 100%, height: 6pt, {
-        place(left + horizon, line(length: 100%, stroke: (paint: col, thickness: 1.4pt, dash: if col == ok { "solid" } else { "dotted" })))
-        place(right + horizon, polygon(fill: col, stroke: none, (0pt, 0pt), (5pt, 2.5pt), (0pt, 5pt)))
+        place(left + horizon, line(length: 100%, stroke: (
+          paint: col,
+          thickness: 1.4pt,
+          dash: if col == ok { "solid" } else { "dotted" },
+        )))
+        place(right + horizon, polygon(
+          fill: col,
+          stroke: none,
+          (0pt, 0pt),
+          (5pt, 2.5pt),
+          (0pt, 5pt),
+        ))
       }),
       if marks.len() > 0 { marks.map(mark).join(h(2pt)) } else { v(7pt) },
     ))
@@ -80,16 +111,35 @@ Ne segue il modello di minaccia (@fig:percorso-e2ee), con quattro attaccanti in 
         fill: rgb("#e9f4ea"),
         stroke: (paint: ok, thickness: 0.8pt, dash: "dashed"),
         {
-          align(center, text(size: 7.5pt, weight: "bold", fill: ok)[Canale cifrato end-to-end: le chiavi private restano sui dispositivi])
+          align(center, text(
+            size: 7.5pt,
+            weight: "bold",
+            fill: ok,
+          )[Canale cifrato end-to-end: le chiavi private restano sui dispositivi])
           v(3pt)
           grid(
             columns: (1fr, 0.5fr, 1fr, 0.5fr, 1fr),
             align: horizon,
-            node("Dispositivo", "cifra", marks: (3,), keys: (chip("privata", risk), chip("pubblica", pub))),
+            node(
+              "Dispositivo",
+              "cifra",
+              marks: (3,),
+              keys: (chip("privata", risk), chip("pubblica", pub)),
+            ),
             link("CIFRATO", ok, marks: (1,)),
-            node("Server", "inoltra", marks: (2, 4), keys: (chip("pubbliche", pub),)),
+            node(
+              "Server",
+              "inoltra",
+              marks: (2, 4),
+              keys: (chip("pubbliche", pub),),
+            ),
             link("CIFRATO", ok, marks: (1,)),
-            node("Dispositivo", "decifra", marks: (3,), keys: (chip("privata", risk), chip("pubblica", pub))),
+            node(
+              "Dispositivo",
+              "decifra",
+              marks: (3,),
+              keys: (chip("privata", risk), chip("pubblica", pub)),
+            ),
           )
         },
       ),
@@ -103,12 +153,23 @@ Ne segue il modello di minaccia (@fig:percorso-e2ee), con quattro attaccanti in 
       column-gutter: 5pt,
       row-gutter: 4pt,
       align: (center + horizon, left + horizon),
-      mark(1), [*Attaccante in rete*: non legge il contenuto, vede solo il traffico. L'E2EE protegge bene.],
-      mark(2), [*Server compromesso o con richieste di accesso*: vede testo cifrato e metadati, non il contenuto. Protegge bene il contenuto, non i metadati.],
-      mark(3), [*Dispositivo compromesso*: il messaggio è già in chiaro. L'E2EE non protegge.],
-      mark(4), [*Impersonificazione*: account registrato da altri o chiavi sostituite dal server. L'attaccante può inviare come l'utente o ricevere al posto del destinatario. L'E2EE protegge solo se le chiavi vengono verificate.],
-      chip("pubblica", pub), [*Chiave pubblica*: il dispositivo la pubblica sul server, che la distribuisce a chi vuole scrivere (chiave di identità e prechiavi, sez. 3.1). Non permette di decifrare.],
-      chip("privata", risk), [*Chiave privata*: resta solo sul dispositivo e non viene mai inviata al server.],
+      mark(1),
+      [*Attaccante in rete*: non legge il contenuto, vede solo il traffico. L'E2EE protegge bene.],
+
+      mark(2),
+      [*Server compromesso o con richieste di accesso*: vede testo cifrato e metadati, non il contenuto. Protegge bene il contenuto, non i metadati.],
+
+      mark(3),
+      [*Dispositivo compromesso*: il messaggio è già in chiaro. L'E2EE non protegge.],
+
+      mark(4),
+      [*Impersonificazione*: account registrato da altri o chiavi sostituite dal server. L'attaccante può inviare come l'utente o ricevere al posto del destinatario. L'E2EE protegge solo se le chiavi vengono verificate.],
+
+      chip("pubblica", pub),
+      [*Chiave pubblica*: il dispositivo la pubblica sul server, che la distribuisce a chi vuole scrivere (chiave di identità e prechiavi, @sez:x3dh). Non permette di decifrare.],
+
+      chip("privata", risk),
+      [*Chiave privata*: resta solo sul dispositivo e non viene mai inviata al server.],
     )
   },
   caption: [Percorso di un messaggio con cifratura end-to-end e posizione delle minacce],

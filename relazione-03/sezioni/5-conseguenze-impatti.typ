@@ -6,7 +6,7 @@ La cifratura end-to-end riduce l'esposizione del contenuto durante la trasmissio
 
 La compromissione di un dispositivo può esporre messaggi e informazioni personali quando sono accessibili all'utente. Per un'organizzazione, lo stesso evento può coinvolgere comunicazioni di lavoro, dati riservati e rapporti con clienti o collaboratori. Ne derivano rischi per la riservatezza, la reputazione e, nei casi più gravi, la continuità delle attività.
 
-La registrazione non autorizzata di un account incide invece sull'identità percepita dagli interlocutori: messaggi inviati dal profilo compromesso possono essere attribuiti alla persona legittima e favorire frodi o ulteriori tentativi di ingegneria sociale. L'episodio Signal-Twilio descritto nella sezione 4 mostra inoltre che la compromissione dell'account non comporta necessariamente l'accesso alla cronologia preesistente @signal-twilio-2022.
+La registrazione non autorizzata di un account incide invece sull'identità percepita dagli interlocutori: messaggi inviati dal profilo compromesso possono essere attribuiti alla persona legittima e favorire frodi o ulteriori tentativi di ingegneria sociale. L'episodio Signal-Twilio descritto nella @sez:signal-twilio mostra inoltre che la compromissione dell'account non comporta necessariamente l'accesso alla cronologia preesistente @signal-twilio-2022.
 
 Anche senza leggere il contenuto, le informazioni associate alle comunicazioni possono rivelare contatti, frequenza dei rapporti e abitudini. L'entità dell'esposizione dipende dai dati effettivamente raccolti e conservati dal servizio: la risposta di Signal alla richiesta giudiziaria del 2016 è un esempio di come la minimizzazione dei dati possa limitarla @signal-subpoena-2016.
 
@@ -21,11 +21,7 @@ La tabella riassume gli impatti che possono permanere quando il rischio si spost
     columns: (1fr, 1.4fr, 1.2fr),
     inset: 8pt,
     align: left + horizon,
-    table.header(
-      [*Scenario*],
-      [*Possibile impatto*],
-      [*Aspetto coinvolto*],
-    ),
+    table.header([*Scenario*], [*Possibile impatto*], [*Aspetto coinvolto*]),
     [Compromissione del dispositivo],
     [Esposizione di messaggi e dati disponibili sul dispositivo],
     [Riservatezza e integrità],
