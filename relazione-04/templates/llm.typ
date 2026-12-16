@@ -1,16 +1,10 @@
-#let llm(author, sections, model-type, body) = {
+#let llm(model-type, body) = {
   [
-    == #author
-
-    Autore delle sezioni:
-
-    #list(..sections)
-
     === Modello utilizzato
 
     #model-type
 
-    === Modalità di utilizzo
+    ==== Modalità di utilizzo
 
     #body
   ]
