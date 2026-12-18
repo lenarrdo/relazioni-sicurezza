@@ -1,3 +1,0 @@
-= Conseguenze e impatti
-
-todo

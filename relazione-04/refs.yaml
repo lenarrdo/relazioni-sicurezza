@@ -1,9 +1,6 @@
-# Bibliografia della Relazione 4. Fonti individuate il 2026-12-16 (da verificare con lettura diretta prima della consegna).
-# Usare @chiave direttamente nei file .typ, ad esempio @ncsc-stepchange-2026.
- 
 ncsc-stepchange-2026:
   type: web
-  title: "A major step change in AI’s offensive cyber capability demands a response"
+  title: "A major step change in AI's offensive cyber capability demands a response"
   author: "Haigh, Peter"
   organization: "National Cyber Security Centre"
   date: 2026-12-01
@@ -45,3 +42,163 @@ ai-safety-report-2026:
   url: "https://arxiv.org/pdf/2602.21012"
   urldate: 2026-12-16
  
+# ---------------------------------------------------------------------------
+# Caso Arup e deepfake (fonti raccolte il 2026-12-18).
+# urldate presente = pagina letta e verificata; "DA LEGGERE" = solo individuata.
+# ---------------------------------------------------------------------------
+
+# Fonte primaria ufficiale: risposta scritta del Secretary for Security di Hong Kong
+# al Consiglio legislativo. Descrive il caso (senza nominare Arup) e afferma che la
+# videoconferenza era PRE-REGISTRATA e senza interazione reale. Riporta anche il caso
+# di maggio 2024 (~HK$4 mln) e i consigli di verifica della polizia.
+hk-legco-2024:
+  type: web
+  title: "LCQ9: Combating frauds involving deepfake"
+  author: "Government of the Hong Kong SAR"
+  organization: "Hong Kong SAR Government, Press Releases"
+  date: 2024-06-26
+  url: "https://www.info.gov.hk/gia/general/202406/26/P2024062600192.htm"
+  urldate: 2026-12-18
+
+# Conferma ufficiale di Arup (portavoce): "fake voices and images were used",
+# nessun sistema interno compromesso, stabilità finanziaria non intaccata.
+cnn-arup-2024:
+  type: web
+  title: "British engineering giant Arup revealed as $25 million deepfake scam victim"
+  author: "Magramo, Kathleen"
+  organization: "CNN"
+  date: 2024-05-17
+  url: "https://www.cnn.com/2024/05/16/tech/arup-deepfake-scam-loss-hong-kong-intl-hnk"
+  urldate: 2026-12-18
+
+# Primo resoconto della conferenza stampa della polizia (febbraio 2024).
+# DA LEGGERE: dettagli su 15 bonifici, 5 conti, sospetto iniziale dell'email.
+cnn-hk-2024:
+  type: web
+  title: "Finance worker pays out $25 million after video call with deepfake ‘chief financial officer’"
+  author: ["Chen, Heather", "Magramo, Kathleen"]
+  organization: "CNN"
+  date: 2024-02-04
+  url: "https://www.cnn.com/2024/02/04/asia/deepfake-cfo-scam-hong-kong-intl-hnk"
+
+# DA LEGGERE (paywall possibile): conferenza stampa della polizia, citazioni dirette.
+scmp-hk-2024:
+  type: web
+  title: "‘Everyone looked real’: multinational firm’s Hong Kong office loses HK$200 million after scammers stage deepfake video meeting"
+  author: "Kong, Harvey"
+  organization: "South China Morning Post"
+  date: 2024-02-04
+  url: "https://www.scmp.com/news/hong-kong/law-and-crime/article/3250851/everyone-looked-real-multinational-firms-hong-kong-office-loses-hk200-million-after-scammers-stage"
+
+# DA LEGGERE (paywall): prima identificazione di Arup come vittima.
+ft-arup-2024:
+  type: web
+  title: "Arup lost $25mn in Hong Kong deepfake video conference scam"
+  organization: "Financial Times"
+  date: 2024-05-16
+  url: "https://www.ft.com/content/b977e8d4-664c-4ae4-8a8e-eb93bdf785ea"
+
+# Intervista al CIO di Arup Rob Greig: "technology-enhanced social engineering",
+# nessun sistema compromesso; deepfake di sé stesso in tempo reale in ~45 minuti con
+# software open source; importanza di visibilità e risposta provata in anticipo.
+wef-arup-2025:
+  type: web
+  title: "‘This happens more frequently than people realize’: Arup chief on the lessons learned from a $25m deepfake crime"
+  author: "Elliott, David"
+  organization: "World Economic Forum"
+  date: 2025-02-04
+  url: "https://www.weforum.org/stories/2025/02/deepfake-ai-cybercrime-arup"
+  urldate: 2026-12-18
+
+# Guida congiunta NSA/FBI/CISA: tipologie (cheap fake vs deepfake), rilevamento passivo
+# vs autenticazione attiva (C2PA), impersonificazione di dirigenti per frode, due casi
+# anonimi del 2023 via WhatsApp/Teams, raccomandazioni (verifica real-time, MFA,
+# piani e tabletop, formazione).
+csi-deepfake-2023:
+  type: report
+  title: "Contextualizing Deepfake Threats to Organizations"
+  author: ["National Security Agency", "Federal Bureau of Investigation", "Cybersecurity and Infrastructure Security Agency"]
+  date: 2023-09
+  url: "https://media.defense.gov/2023/Sep/12/2003298925/-1/-1/0/CSI-DEEPFAKE-THREATS.PDF"
+  urldate: 2026-12-18
+
+# FBI: l'AI amplifica schemi già esistenti (velocità, scala, automazione);
+# voice/video cloning per autorizzare transazioni fraudolente; raccomandazioni.
+fbi-sf-ai-2024:
+  type: web
+  title: "FBI Warns of Increasing Threat of Cyber Criminals Utilizing Artificial Intelligence"
+  organization: "FBI San Francisco"
+  date: 2024-05-08
+  url: "https://www.fbi.gov/contact-us/field-offices/sanfrancisco/news/fbi-warns-of-increasing-threat-of-cyber-criminals-utilizing-artificial-intelligence"
+  urldate: 2026-12-18
+
+# Dati 2025: BEC 24.768 denunce e ~3,05 mld $ di perdite; denunce con riferimento
+# all'AI 22.364 (~893 mln $); BEC con AI >30 mln $ (solo 135 denunce BEC citano l'AI).
+# Utile per contestualizzare: il BEC resta enorme, la quota "AI" dichiarata è piccola.
+ic3-2025:
+  type: report
+  title: "2025 IC3 Annual Report"
+  author: "Federal Bureau of Investigation, Internet Crime Complaint Center"
+  date: 2026
+  url: "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf"
+  urldate: 2026-12-18
+
+# BEC su piattaforme di videoconferenza (già prima dei deepfake diffusi).
+# DA LEGGERE.
+ic3-bec-virtual-2022:
+  type: web
+  title: "Business Email Compromise: Virtual Meeting Platforms"
+  organization: "FBI Internet Crime Complaint Center"
+  date: 2022-02-16
+  url: "https://www.ic3.gov/PSA/2022/PSA220216"
+
+# DA LEGGERE: tassonomia rilevamento/provenienza/watermarking e loro limiti.
+nist-ai-100-4:
+  type: report
+  title: "Reducing Risks Posed by Synthetic Content: An Overview of Technical Approaches to Digital Content Transparency (NIST AI 100-4)"
+  author: "National Institute of Standards and Technology"
+  date: 2024-11-20
+  url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf"
+
+# DA LEGGERE: studio accademico, ascoltatori riconoscono il parlato sintetico
+# solo ~73% delle volte, anche dopo addestramento.
+mai-2023:
+  type: article
+  title: "Warning: Humans cannot reliably detect speech deepfakes"
+  author: ["Mai, Kimberly T.", "Bray, Sergi", "Davies, Toby", "Griffin, Lewis D."]
+  parent:
+    type: periodical
+    title: "PLOS ONE"
+    volume: 18
+    issue: 8
+  date: 2023-08-02
+  serial-number:
+    doi: "10.1371/journal.pone.0285333"
+  url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0285333"
+
+# Casi di confronto -------------------------------------------------------
+
+# DA LEGGERE: 2019, voce clonata del CEO della capogruppo, ~220.000 € (243.000 $).
+trendmicro-2019:
+  type: web
+  title: "Unusual CEO Fraud via Deepfake Audio Steals US$243,000 From U.K. Company"
+  organization: "Trend Micro"
+  date: 2019-09-05
+  url: "https://www.trendmicro.com/vinfo/gb/security/news/cyber-attacks/unusual-ceo-fraud-via-deepfake-audio-steals-us-243-000-from-u-k-company"
+
+# DA LEGGERE: maggio 2024, tentativo fallito contro WPP (account WhatsApp falso,
+# riunione Teams, voce clonata e video YouTube).
+guardian-wpp-2024:
+  type: web
+  title: "CEO of world’s biggest ad firm targeted by deepfake scam"
+  organization: "The Guardian"
+  date: 2024-05-10
+  url: "https://www.theguardian.com/technology/article/2024/may/10/ceo-wpp-deepfake-scam"
+
+# DA LEGGERE: luglio 2024, tentativo fallito contro Ferrari, sventato con una
+# domanda di verifica (titolo di un libro consigliato dal CEO).
+mit-smr-ferrari-2025:
+  type: web
+  title: "How Ferrari Hit the Brakes on a Deepfake CEO"
+  organization: "MIT Sloan Management Review"
+  url: "https://sloanreview.mit.edu/article/how-ferrari-hit-the-brakes-on-a-deepfake-ceo"
