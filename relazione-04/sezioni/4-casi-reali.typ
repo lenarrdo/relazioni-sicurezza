@@ -1,5 +1,7 @@
 = Casi reali ed esempi noti <sez:casi-reali>
 
+// AUTORE: Amedeo
+
 // STRUTTURA (≈ 350–450 parole). Confronto tra pochi casi documentati, per evidenziare quali
 // controlli hanno fermato l'attacco e quali no. Proposta: tabella comparativa finale
 // (anno, canale, tecnica, esito, controllo decisivo).
