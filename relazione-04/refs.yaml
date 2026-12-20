@@ -6,7 +6,7 @@ ncsc-stepchange-2026:
   date: 2026-12-01
   url: "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response"
   urldate: 2026-12-16
- 
+
 ncsc-agentic-2026:
   type: web
   title: "Familiar weaknesses, exploited faster: defending against agentic cyber attacks"
@@ -15,7 +15,7 @@ ncsc-agentic-2026:
   date: 2026-11-24
   url: "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks"
   urldate: 2026-12-16
- 
+
 # Pagina originale NON ancora letta: aprirla, verificare l'affermazione e aggiungere urldate.
 gtig-agentic-2026:
   type: web
@@ -24,7 +24,7 @@ gtig-agentic-2026:
   organization: "Google Cloud"
   date: 2026-11-16
   url: "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold"
- 
+
 anthropic-glasswing-2026:
   type: web
   title: "Project Glasswing: An initial update"
@@ -33,7 +33,7 @@ anthropic-glasswing-2026:
   date: 2026-05-22
   url: "https://www.anthropic.com/news/glasswing-initial-update"
   urldate: 2026-12-16
- 
+
 ai-safety-report-2026:
   type: report
   title: "International AI Safety Report 2026"
@@ -41,7 +41,7 @@ ai-safety-report-2026:
   date: 2026-02
   url: "https://arxiv.org/pdf/2602.21012"
   urldate: 2026-12-16
- 
+
 # ---------------------------------------------------------------------------
 # Caso Arup e deepfake (fonti raccolte il 2026-12-18).
 # urldate presente = pagina letta e verificata; "DA LEGGERE" = solo individuata.
@@ -118,7 +118,12 @@ wef-arup-2025:
 csi-deepfake-2023:
   type: report
   title: "Contextualizing Deepfake Threats to Organizations"
-  author: ["National Security Agency", "Federal Bureau of Investigation", "Cybersecurity and Infrastructure Security Agency"]
+  author:
+    [
+      "National Security Agency",
+      "Federal Bureau of Investigation",
+      "Cybersecurity and Infrastructure Security Agency",
+    ]
   date: 2023-09
   url: "https://media.defense.gov/2023/Sep/12/2003298925/-1/-1/0/CSI-DEEPFAKE-THREATS.PDF"
   urldate: 2026-12-18
@@ -153,20 +158,23 @@ ic3-bec-virtual-2022:
   url: "https://www.ic3.gov/PSA/2022/PSA220216"
   urldate: 2026-12-18
 
-# DA LEGGERE: tassonomia rilevamento/provenienza/watermarking e loro limiti.
+# Sezioni su watermark, metadati, rilevamento: metadati rimovibili, robustezza
+# audio/video poco studiata, rilevamento = "cat-and-mouse", efficacia legata all'adozione diffusa.
 nist-ai-100-4:
   type: report
   title: "Reducing Risks Posed by Synthetic Content: An Overview of Technical Approaches to Digital Content Transparency (NIST AI 100-4)"
   author: "National Institute of Standards and Technology"
   date: 2024-11-20
   url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf"
+  urldate: 2026-12-20
 
-# DA LEGGERE: studio accademico, ascoltatori riconoscono il parlato sintetico
-# solo ~73% delle volte, anche dopo addestramento.
+# Abstract e risultati: n=529, falsi riconosciuti nel 73% dei casi; mostrare esempi
+# migliora solo di poco (~+4%); rilevatori fuori dominio classificano male i contenuti autentici.
 mai-2023:
   type: article
   title: "Warning: Humans cannot reliably detect speech deepfakes"
-  author: ["Mai, Kimberly T.", "Bray, Sergi", "Davies, Toby", "Griffin, Lewis D."]
+  author:
+    ["Mai, Kimberly T.", "Bray, Sergi", "Davies, Toby", "Griffin, Lewis D."]
   parent:
     type: periodical
     title: "PLOS ONE"
@@ -176,6 +184,7 @@ mai-2023:
   serial-number:
     doi: "10.1371/journal.pone.0285333"
   url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0285333"
+  urldate: 2026-12-20
 
 # Casi di confronto -------------------------------------------------------
 
@@ -215,7 +224,18 @@ mit-smr-ferrari-2025:
 pei-deepfake:
   type: web
   title: "Deepfake Generation and Detection: A Benchmark and Survey"
-  author: ["Pei, Gan", "Zhang, Jiangning", "Hu, Menghan", "Zhang, Zhenyu", "Wang, Chengjie", "Wu, Yunsheng", "Zhai, Guangtao", "Yang, Jian", "Tao, Dacheng"]
+  author:
+    [
+      "Pei, Gan",
+      "Zhang, Jiangning",
+      "Hu, Menghan",
+      "Zhang, Zhenyu",
+      "Wang, Chengjie",
+      "Wu, Yunsheng",
+      "Zhai, Guangtao",
+      "Yang, Jian",
+      "Tao, Dacheng",
+    ]
   organization: "arXiv"
   date: 2026-03-09
   url: "https://arxiv.org/abs/2403.17881v5"
@@ -224,7 +244,22 @@ pei-deepfake:
 wang-valle:
   type: web
   title: "Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers"
-  author: ["Wang, Chengyi", "Chen, Sanyuan", "Wu, Yu", "Zhang, Ziqiang", "Zhou, Long", "Liu, Shujie", "Chen, Zhuo", "Liu, Yanqing", "Wang, Huaming", "Li, Jinyu", "He, Lei", "Zhao, Sheng", "Wei, Furu"]
+  author:
+    [
+      "Wang, Chengyi",
+      "Chen, Sanyuan",
+      "Wu, Yu",
+      "Zhang, Ziqiang",
+      "Zhou, Long",
+      "Liu, Shujie",
+      "Chen, Zhuo",
+      "Liu, Yanqing",
+      "Wang, Huaming",
+      "Li, Jinyu",
+      "He, Lei",
+      "Zhao, Sheng",
+      "Wei, Furu",
+    ]
   organization: "arXiv"
   date: 2023-01-05
   url: "https://arxiv.org/abs/2301.02111"
