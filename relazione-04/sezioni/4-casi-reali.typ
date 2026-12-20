@@ -16,19 +16,22 @@ Contro WPP, la più grande società pubblicitaria del mondo, i truffatori hanno 
 
 Successivamente, nel luglio 2024, un dirigente Ferrari ha ricevuto su WhatsApp, da un numero sconosciuto, messaggi di un truffatore che si spacciava per l'amministratore delegato Benedetto Vigna e parlava di un'acquisizione riservata e urgente. Nella telefonata che è seguita, un deepfake vocale imitava l'accento di Vigna, ma il dirigente ha notato lievi incoerenze nel tono. Ha quindi chiesto il titolo di un libro che Vigna gli aveva consigliato pochi giorni prima, riuscendo a sventare l'attacco @mit-smr-ferrari-2025.
 
-#figure(
+#figure({
+  set par(justify: false)
+  set text(size: 0.9em, hyphenate: false)
   table(
-    columns: (17%, 21%, 24%, 15%, 23%),
-    align: left,
-    inset: 5pt,
+    columns: (auto, 1fr, 1.4fr, 1fr, 1.3fr),
+    align: left + top,
+    inset: (x: 6pt, y: 5pt),
     stroke: (x, y) => (bottom: 0.5pt + luma(195)),
     table.header([*Caso*], [*Canale*], [*Contributo dell'IA*], [*Esito*], [*Controllo decisivo*]),
-    [UAE, 2020], [Telefono, e-mail], [Voce sintetica di un solo dirigente], [Circa 35 mln US\$ persi], [Nessuno prima dei trasferimenti],
-    [Arup, 2024], [E-mail, video, chat], [Volti e voci sintetici di più colleghi], [Circa HK\$200 mln persi], [Verifica solo a posteriori],
+    [UAE, 2020], [Telefono, #box[e-mail]], [Voce sintetica di un solo dirigente], [35 mln US\$ persi], [Nessuno prima dei trasferimenti],
+    [Arup, 2024], [#box[E-mail], video, chat], [Volti e voci sintetici di più colleghi], [200 mln HK\$ persi], [Verifica solo a posteriori],
     [WPP, 2024], [WhatsApp, Teams], [Voce clonata, affiancata da video pubblici], [Sventato], [Vigilanza del destinatario],
-    [Ferrari, 2024], [WhatsApp, telefono], [Voce clonata con l'accento del dirigente], [Sventato], [Domanda su un fatto condiviso],
-  ),
-  caption: [Confronto tra i casi discussi @darkreading-uae-2021 @cnn-hk-2024 @cnn-arup-2024 @guardian-wpp-2024 @mit-smr-ferrari-2025.],
+    [Ferrari, 2024], [WhatsApp, telefono], [Voce clonata con l'accento del dirigente], [Sventato], [Domanda su un "segreto" condiviso],
+  )
+},
+  caption: [Confronto tra i casi discussi (importi approssimativi) @darkreading-uae-2021 @cnn-hk-2024 @cnn-arup-2024 @guardian-wpp-2024 @mit-smr-ferrari-2025.],
 )
 
 Nei casi recenti l'IA non introduce un nuovo tipo di attacco: abbassa il costo di rendere credibile un'identità e moltiplica i canali su cui il falso appare coerente. Nel caso Arup questo è bastato a superare il sospetto iniziale del dipendente. Nei casi sventati, invece, la difesa non è dipesa dal riconoscimento del falso a vista o a orecchio. Ha funzionato una verifica che l'IA non poteva aggirare: un segreto condiviso o un'anomalia nel processo.
