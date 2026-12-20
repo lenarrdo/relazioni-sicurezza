@@ -144,13 +144,13 @@ ic3-2025:
   urldate: 2026-12-18
 
 # BEC su piattaforme di videoconferenza (già prima dei deepfake diffusi).
-# DA LEGGERE.
 ic3-bec-virtual-2022:
   type: web
   title: "Business Email Compromise: Virtual Meeting Platforms"
   organization: "FBI Internet Crime Complaint Center"
   date: 2022-02-16
   url: "https://www.ic3.gov/PSA/2022/PSA220216"
+  urldate: 2026-12-18
 
 # DA LEGGERE: tassonomia rilevamento/provenienza/watermarking e loro limiti.
 nist-ai-100-4:
@@ -202,3 +202,21 @@ mit-smr-ferrari-2025:
   title: "How Ferrari Hit the Brakes on a Deepfake CEO"
   organization: "MIT Sloan Management Review"
   url: "https://sloanreview.mit.edu/article/how-ferrari-hit-the-brakes-on-a-deepfake-ceo"
+
+pei-deepfake:
+  type: web
+  title: "Deepfake Generation and Detection: A Benchmark and Survey"
+  author: ["Pei, Gan", "Zhang, Jiangning", "Hu, Menghan", "Zhang, Zhenyu", "Wang, Chengjie", "Wu, Yunsheng", "Zhai, Guangtao", "Yang, Jian", "Tao, Dacheng"]
+  organization: "arXiv"
+  date: 2026-03-09
+  url: "https://arxiv.org/abs/2403.17881v5"
+  urldate: 2026-12-18
+
+wang-valle:
+  type: web
+  title: "Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers"
+  author: ["Wang, Chengyi", "Chen, Sanyuan", "Wu, Yu", "Zhang, Ziqiang", "Zhou, Long", "Liu, Shujie", "Chen, Zhuo", "Liu, Yanqing", "Wang, Huaming", "Li, Jinyu", "He, Lei", "Zhao, Sheng", "Wei, Furu"]
+  organization: "arXiv"
+  date: 2023-01-05
+  url: "https://arxiv.org/abs/2301.02111"
+  urldate: 2026-12-18

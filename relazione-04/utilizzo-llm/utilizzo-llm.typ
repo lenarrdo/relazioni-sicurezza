@@ -9,3 +9,4 @@
 #include "autori/andrei.typ"
 #include "autori/andrea-zanzarella.typ"
 #include "autori/leonardo-miani.typ"
+#include "autori/davide-giordano.typ"
