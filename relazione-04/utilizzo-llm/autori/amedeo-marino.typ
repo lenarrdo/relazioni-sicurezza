@@ -1,7 +1,5 @@
 #import "../../templates/llm.typ": *
 
-== Amedeo Marino
-
 #llm(
   "Claude Opus 5.5 (Anthropic)",
 )[
