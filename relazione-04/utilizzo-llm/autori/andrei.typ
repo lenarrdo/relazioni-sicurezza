@@ -10,7 +10,7 @@
   Richiesta iniziale, con allegato il PDF della consegna (estratto):
 
   #prompt(
-    "dobbiamo scrivere una relazione di sicurezza dei sistemi informativi. [...] Analizzare come l'introduzione degli LLM e dell'AI stia modificando le capacità degli attaccanti e dei difensori, la fattibilità e la scalabilità degli attacchi e, conseguentemente, il profilo di rischio delle organizzazioni. [...] Trova delle fonti che possa analizzare e integrare nelle parit interessat",
+    "dobbiamo scrivere una relazione di sicurezza dei sistemi informativi. [...] Analizza come l'introduzione degli LLM e dell'AI stia modificando le capacità degli attaccanti e dei difensori, la fattibilità e la scalabilità degli attacchi e, conseguentemente, il profilo di rischio delle organizzazioni. [...] Trova delle fonti che possa analizzare e integrare nelle parit interessat",
   )
 
   Revisione dopo la mia riscrittura (seguita dal testo riscritto):
