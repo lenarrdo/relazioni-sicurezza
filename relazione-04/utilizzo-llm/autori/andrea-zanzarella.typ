@@ -1,8 +1,7 @@
 #import "/templates/llm.typ": *
 
-== Andrea Zanzarella
-
 #llm(
+  "Andrea Zanzarella",
   "Claude Sonnet 5.5 Medium",
 )[
   *Attività svolte con il supporto del modello*

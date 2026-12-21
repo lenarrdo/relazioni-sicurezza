@@ -5,8 +5,8 @@
 // ed eventuali modifiche introdotte a seguito dell’output.
 // Non inventare l'uso del modello per autori che non l'hanno utilizzato.
 
-// #include "autori/amedeo-marino.typ"
-// #include "autori/andrea-zanzarella.typ"
+#include "autori/amedeo-marino.typ"
+#include "autori/andrea-zanzarella.typ"
 #include "autori/andrei.typ"
 #include "autori/davide-giordano.typ"
 #include "autori/leonardo-miani.typ"
