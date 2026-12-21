@@ -1,6 +1,7 @@
-#import "../../templates/llm.typ": *
+#import "/templates/llm.typ": *
 
 #llm(
+  "Andrei Daniel Stefan",
   "Claude Sonnet 5.5 (Anthropic)",
 )[
   Il modello è stato usato per cercare fonti sul web, preparare una prima bozza delle due sezioni e produrre i file Typst e la bibliografia (`refs.yaml`). Ho poi riletto la proposta e riscritto il testo, eliminando alcune parti.
@@ -19,3 +20,4 @@
     "Riscrivi le rispettive sezioni considerando che ho letto cio che hai proposto e l'ho riscritto cosi:",
   )
 ]
+

@@ -1,10 +1,8 @@
-#let llm(model-type, body) = {
+#let llm(author, model-type, body) = {
   [
-    === Modello utilizzato
+    #heading(level: 2, outlined: false)[#author]
 
-    #model-type
-
-    ==== Modalità di utilizzo
+    #heading(level: 3, outlined: false)[Modalità di utilizzo - #model-type]
 
     #body
   ]

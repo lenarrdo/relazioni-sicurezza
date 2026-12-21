@@ -1,4 +1,4 @@
-#import "../../templates/llm.typ": *
+#import "/templates/llm.typ": *
 
 #llm(
   "Claude Opus 5.5 (Anthropic)",
