@@ -2,9 +2,9 @@
 
 == Impatti del caso
 
-La perdita diretta è di circa 200 milioni di dollari di Hong Kong, pari a 25 milioni di dollari statunitensi @cnn-arup-2024. Arup ha dichiarato che la stabilità finanziaria e le attività dell'azienda non sono state intaccate e che nessun sistema interno è stato compromesso @cnn-arup-2024. Gli altri impatti sono più difficili da misurare: l'esposizione pubblica del caso, i rapporti con i clienti e la fiducia tra colleghi, che dopo un episodio simile possono dubitare di ogni richiesta ricevuta in videochiamata.
+La perdita diretta è di circa 25 milioni di dollari statunitensi, ma Arup ha dichiarato che la stabilità finanziaria e le attività dell'azienda non sono state intaccate @cnn-arup-2024. Gli altri impatti sono più difficili da misurare: l'esposizione pubblica del caso, i rapporti con i clienti e la fiducia tra colleghi, che dopo un episodio simile possono dubitare di ogni richiesta ricevuta in videochiamata.
 
-C'è poi un rischio organizzativo. Chi ha eseguito i bonifici è il bersaglio più visibile, ma il processo gli consentiva di autorizzare molti pagamenti sulla base di una sola conversazione (@sez:analisi-tecnica). Attribuire l'episodio al singolo dipendente nasconderebbe il difetto del processo e scoraggerebbe le segnalazioni di futuri tentativi sospetti.
+C'è poi un rischio organizzativo. Chi ha eseguito i bonifici è il bersaglio più visibile, ma i pagamenti sono partiti prima di un riscontro con la sede centrale (@sez:casi-reali). Le informazioni pubbliche non permettono di stabilire quali controlli fossero previsti (@sez:analisi-tecnica). Attribuire l'episodio al singolo dipendente nasconderebbe l'eventuale difetto del processo e scoraggerebbe le segnalazioni di futuri tentativi sospetti.
 
 == Limiti del rilevamento dei deepfake
 
@@ -17,7 +17,7 @@ La difesa più intuitiva è riconoscere il falso, ma nessun approccio basta da s
     inset: 4pt,
     stroke: (x, y) => (bottom: 0.5pt + luma(195)),
     table.header([*Approccio*], [*Limite principale*], [*Utilità nel caso Arup*]),
-    [Riconoscimento umano], [Falsi parlati individuati solo nel 73% dei casi; mostrare esempi migliora poco @mai-2023.], [Bassa: il dipendente non aveva motivo di sospettare.],
+    [Riconoscimento umano], [Falsi parlati individuati solo nel 73% dei casi; mostrare esempi migliora poco @mai-2023.], [Bassa: la videoconferenza ha fatto cadere i sospetti iniziali (@sez:casi-reali).],
     [Rilevatori automatici], [Gioco del gatto e del topo; spesso efficaci solo su specifici generatori @nist-ai-100-4; classificano male dati fuori dal loro dominio @mai-2023.], [Parziale, come supporto; i falsi positivi bloccano comunicazioni legittime.],
     [Provenienza (C2PA, filigrane)], [Metadati rimovibili, robustezza audio e video poco studiata, efficacia legata a un'adozione ampia @nist-ai-100-4.], [Scarsa: una videochiamata in tempo reale non offre un contenuto da verificare a posteriori.],
   ) },
@@ -48,4 +48,4 @@ Le contromisure hanno un prezzo. Una verifica fuori banda su ogni pagamento rall
 */
 == Incertezze sui dati
 
-Le statistiche sono incomplete. Nel 2025 l'IC3 ha registrato per il BEC circa 3,05 miliardi di dollari di perdite, ma solo 135 denunce BEC citano l'AI, per oltre 30 milioni di dollari @ic3-2025. Il dato non significa che l'AI pesi poco: molte vittime potrebbero non sapere di essere state ingannate da un contenuto sintetico. Anche sul caso Arup le fonti non coincidono. La risposta del governo di Hong Kong descrive una videoconferenza preregistrata e senza interazione @hk-legco-2024, mentre il resoconto giornalistico iniziale parlava di una videochiamata con un falso direttore finanziario @cnn-hk-2024. Il numero di partecipanti falsi e le tecniche usate non sono confermati da fonti ufficiali.
+Le statistiche sono incomplete. Sul totale delle perdite da BEC denunciate all'IC3 nel 2025 (@sez:descrizione), solo 135 denunce citano l'IA, per oltre 30 milioni di dollari @ic3-2025. Il dato non significa che l'IA pesi poco: molte vittime potrebbero non sapere di essere state ingannate da un contenuto sintetico. Anche sul caso Arup il quadro è parziale. La videoconferenza è descritta come preregistrata (@sez:analisi-tecnica) e, secondo la polizia citata da AFP, tutti i partecipanti tranne la vittima erano falsi @hkfp-arup-2024, ma non è noto quali strumenti o modelli siano stati impiegati.

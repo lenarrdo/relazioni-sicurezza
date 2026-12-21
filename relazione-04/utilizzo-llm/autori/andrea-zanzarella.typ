@@ -11,7 +11,7 @@
 
   *Prompt più significativi*
   #prompt(
-    "controlla che il contenuto della descrizione sia coerente con le altre sezioni e che non ci siano ripetizioni, generami un riepilogo e non modificare niente",
+    "controlla che il contenuto della descrizione e dei rischi sia coerente con le altre sezioni e che non ci siano ripetizioni, generami un riepilogo e non modificare niente",
   )
 
   *Verifica delle fonti*
