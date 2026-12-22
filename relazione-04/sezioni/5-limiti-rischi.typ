@@ -1,4 +1,4 @@
-= Limiti, trade-off e rischi rilevanti <sez:limiti-rischi>
+= Limiti, trade-off e rischi rilevanti <sez:d-limiti-rischi>
 
 == Impatti del caso
 
@@ -22,7 +22,7 @@ La difesa più intuitiva è riconoscere il falso, ma nessun approccio basta da s
       ),
       [Riconoscimento umano],
       [Falsi parlati individuati solo nel 73% dei casi, pur sapendo di ascoltarne; mostrare esempi migliora poco @mai-2023.],
-      [Bassa: la videoconferenza ha fatto cadere i sospetti iniziali (@sez:casi-reali) e un dipendente sotto pressione parte da condizioni peggiori.],
+      [Bassa: la videoconferenza ha fatto cadere i sospetti iniziali (@sez:c-casi-reali) e un dipendente sotto pressione parte da condizioni peggiori.],
 
       [Rilevatori automatici],
       [Gioco del gatto e del topo; spesso efficaci solo su specifici generatori @nist-ai-100-4; classificano male dati fuori dal loro dominio @mai-2023.],
@@ -58,4 +58,4 @@ Le contromisure hanno un prezzo. Una verifica fuori banda su ogni pagamento rall
 */
 == Incertezze sui dati
 
-Le statistiche sono incomplete. Sul totale delle perdite da BEC denunciate all'IC3 nel 2025 (@sez:descrizione), solo 135 denunce citano l'IA, per oltre 30 milioni di dollari @ic3-2025. Il dato non significa che l'IA pesi poco: molte vittime potrebbero non sapere di essere state ingannate da un contenuto sintetico. Anche sul caso Arup il quadro è parziale. La videoconferenza è descritta come preregistrata (@sez:analisi-tecnica) e, secondo la polizia citata da AFP, tutti i partecipanti tranne la vittima erano falsi @hkfp-arup-2024, ma non è noto quali strumenti o modelli siano stati impiegati.
+Le statistiche sono incomplete. Sul totale delle perdite da BEC denunciate all'IC3 nel 2025 (@sez:a-descrizione), solo 135 denunce citano l'IA, per oltre 30 milioni di dollari @ic3-2025. Il dato non significa che l'IA pesi poco: molte vittime potrebbero non sapere di essere state ingannate da un contenuto sintetico. Anche sul caso Arup il quadro è parziale. La videoconferenza è descritta come preregistrata (@sez:b-analisi-tecnica) e, secondo la polizia citata da AFP, tutti i partecipanti tranne la vittima erano falsi @hkfp-arup-2024, ma non è noto quali strumenti o modelli siano stati impiegati.

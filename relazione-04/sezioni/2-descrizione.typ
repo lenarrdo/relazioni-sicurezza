@@ -1,4 +1,4 @@
-= Descrizione del tema e contesto di rischio <sez:descrizione>
+= Descrizione del tema e contesto di rischio <sez:a-descrizione>
 
 == La frode con impersonificazione di un dirigente
 
@@ -12,11 +12,11 @@ La proprietà compromessa non è la riservatezza dei sistemi: Arup ha dichiarato
 
 == Minacce e vulnerabilità
 
-L'attaccante considerato è un soggetto esterno che agisce per profitto e non ha bisogno di entrare nella rete aziendale: gli bastano un canale per contattare la vittima e materiale per imitare persone che questa conosce (@sez:analisi-tecnica). Le vulnerabilità sfruttate sono umane (autorità, urgenza e segretezza scoraggiano il controllo), di processo (un solo dipendente ha eseguito 15 bonifici @hkfp-arup-2024 verso cinque conti locali @hk-legco-2024 prima di un riscontro con la sede centrale) e tecnologiche (vedere una persona in una riunione virtuale non ne dimostra l'identità).
+L'attaccante considerato è un soggetto esterno che agisce per profitto e non ha bisogno di entrare nella rete aziendale: gli bastano un canale per contattare la vittima e materiale per imitare persone che questa conosce (@sez:b-analisi-tecnica). Le vulnerabilità sfruttate sono umane (autorità, urgenza e segretezza scoraggiano il controllo), di processo (un solo dipendente ha eseguito 15 bonifici @hkfp-arup-2024 verso cinque conti locali @hk-legco-2024 prima di un riscontro con la sede centrale) e tecnologiche (vedere una persona in una riunione virtuale non ne dimostra l'identità).
 
 == Valutazione del rischio
 
-Riteniamo che la probabilità di attacchi di questo tipo sia in crescita, perché gli strumenti sono più accessibili (@sez:casi-reali), mentre l'impatto di un singolo episodio può essere molto alto: circa 200 milioni di dollari di Hong Kong nel caso Arup @cnn-arup-2024. Il rischio è quindi prioritario per le organizzazioni che autorizzano pagamenti a distanza. La tabella collega gli elementi descritti.
+Riteniamo che la probabilità di attacchi di questo tipo sia in crescita, perché gli strumenti sono più accessibili (@sez:c-casi-reali), mentre l'impatto di un singolo episodio può essere molto alto: circa 200 milioni di dollari di Hong Kong nel caso Arup @cnn-arup-2024. Il rischio è quindi prioritario per le organizzazioni che autorizzano pagamenti a distanza. La tabella collega gli elementi descritti.
 
 #figure(
   {

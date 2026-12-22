@@ -1,6 +1,6 @@
-= Strategie e misure di mitigazione <sez:mitigazioni>
+= Strategie e misure di mitigazione <sez:e-mitigazioni>
 
-Se l'intelligenza artificiale rende la creazione di contenuti sintetici sempre più rapida, economica ed efficace — già pochi secondi di audio bastano per clonare una voce @wang-valle — sul piano difensivo, nonostante i progressi nel rilevamento e nell'autenticazione, non offre ancora una garanzia equivalente @csi-deepfake-2023. Come mostrato nella @sez:limiti-rischi, i rilevatori automatici soffrono di falsi positivi e non possono reggere da soli un'autorizzazione di pagamento. La difesa efficace si sposta quindi dagli strumenti tecnologici ai processi, progettati per funzionare anche quando il falso non viene riconosciuto.
+Se l'intelligenza artificiale rende la creazione di contenuti sintetici sempre più rapida, economica ed efficace — già pochi secondi di audio bastano per clonare una voce @wang-valle — sul piano difensivo, nonostante i progressi nel rilevamento e nell'autenticazione, non offre ancora una garanzia equivalente @csi-deepfake-2023. Come mostrato nella @sez:d-limiti-rischi, i rilevatori automatici soffrono di falsi positivi e non possono reggere da soli un'autorizzazione di pagamento. La difesa efficace si sposta quindi dagli strumenti tecnologici ai processi, progettati per funzionare anche quando il falso non viene riconosciuto.
 
 == Controlli di processo
 
@@ -10,7 +10,7 @@ La combinazione di urgenza e segretezza non giustifica deroghe: va trattata come
 
 == Controlli tecnici
 
-Gli strumenti tecnici vanno adottati in un approccio stratificato, integrando le difese tecnologiche con la supervisione umana @mit-smr-ferrari-2025. L'autenticazione a più fattori (MFA) protegge l'accesso ai canali sensibili e l'esecuzione delle transazioni finanziarie, mentre i test di liveness aiutano a verificare che nelle comunicazioni in tempo reale l'interlocutore sia una persona fisica presente @csi-deepfake-2023. Tuttavia, l'MFA certifica l'identità di chi autorizza l'operazione, non l'autenticità della richiesta ricevuta in video. Sul fronte dei contenuti pubblici, watermarking e standard di provenienza (come C2PA) possono aiutare a certificare i media ufficiali dei dirigenti @csi-deepfake-2023, mentre gli strumenti di rilevamento automatico restano soltanto di supporto per le ragioni già viste (@sez:limiti-rischi).
+Gli strumenti tecnici vanno adottati in un approccio stratificato, integrando le difese tecnologiche con la supervisione umana @mit-smr-ferrari-2025. L'autenticazione a più fattori (MFA) protegge l'accesso ai canali sensibili e l'esecuzione delle transazioni finanziarie, mentre i test di liveness aiutano a verificare che nelle comunicazioni in tempo reale l'interlocutore sia una persona fisica presente @csi-deepfake-2023. Tuttavia, l'MFA certifica l'identità di chi autorizza l'operazione, non l'autenticità della richiesta ricevuta in video. Sul fronte dei contenuti pubblici, watermarking e standard di provenienza (come C2PA) possono aiutare a certificare i media ufficiali dei dirigenti @csi-deepfake-2023, mentre gli strumenti di rilevamento automatico restano soltanto di supporto per le ragioni già viste (@sez:d-limiti-rischi).
 
 == Persone e preparazione
 

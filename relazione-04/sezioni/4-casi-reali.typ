@@ -1,4 +1,4 @@
-= Casi reali ed esempi noti <sez:casi-reali>
+= Casi reali ed esempi noti <sez:c-casi-reali>
 
 == Caso centrale: Arup (Hong Kong, gennaio 2024)
 

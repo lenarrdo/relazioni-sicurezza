@@ -1,4 +1,4 @@
-= Analisi tecnica e organizzativa dell'attacco <sez:analisi-tecnica>
+= Analisi tecnica e organizzativa dell'attacco <sez:b-analisi-tecnica>
 
 == Dall'invito al pagamento
 
