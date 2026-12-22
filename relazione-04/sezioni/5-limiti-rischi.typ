@@ -11,16 +11,28 @@ C'è poi un rischio organizzativo. Chi ha eseguito i bonifici è il bersaglio pi
 La difesa più intuitiva è riconoscere il falso, ma nessun approccio basta da solo. Per le persone, uno studio dell'University College London (Mai et al.) ha fatto ascoltare a 529 partecipanti audio autentico e sintetico, in inglese e in mandarino, chiedendo di individuare i falsi @mai-2023. La tabella riassume i risultati di questo studio e i limiti degli altri due approcci.
 
 #figure(
-  { set par(justify: false); set text(size: 8.5pt, hyphenate: false); table(
-    columns: (20%, 45%, 35%),
-    align: left,
-    inset: 4pt,
-    stroke: (x, y) => (bottom: 0.5pt + luma(195)),
-    table.header([*Approccio*], [*Limite principale*], [*Utilità nel caso Arup*]),
-    [Riconoscimento umano], [Falsi parlati individuati solo nel 73% dei casi; mostrare esempi migliora poco @mai-2023.], [Bassa: la videoconferenza ha fatto cadere i sospetti iniziali (@sez:casi-reali).],
-    [Rilevatori automatici], [Gioco del gatto e del topo; spesso efficaci solo su specifici generatori @nist-ai-100-4; classificano male dati fuori dal loro dominio @mai-2023.], [Parziale, come supporto; i falsi positivi bloccano comunicazioni legittime.],
-    [Provenienza (C2PA, filigrane)], [Metadati rimovibili, robustezza audio e video poco studiata, efficacia legata a un'adozione ampia @nist-ai-100-4.], [Scarsa: una videochiamata in tempo reale non offre un contenuto da verificare a posteriori.],
-  ) },
+  {
+    set par(justify: false)
+    set text(size: 8.5pt, hyphenate: false)
+    table(
+      columns: (20%, 45%, 35%),
+      align: left,
+      table.header(
+        [*Approccio*], [*Limite principale*], [*Utilità nel caso Arup*]
+      ),
+      [Riconoscimento umano],
+      [Falsi parlati individuati solo nel 73% dei casi; mostrare esempi migliora poco @mai-2023.],
+      [Bassa: la videoconferenza ha fatto cadere i sospetti iniziali (@sez:casi-reali).],
+
+      [Rilevatori automatici],
+      [Gioco del gatto e del topo; spesso efficaci solo su specifici generatori @nist-ai-100-4; classificano male dati fuori dal loro dominio @mai-2023.],
+      [Parziale, come supporto; i falsi positivi bloccano comunicazioni legittime.],
+
+      [Provenienza (C2PA, filigrane)],
+      [Metadati rimovibili, robustezza audio e video poco studiata, efficacia legata a un'adozione ampia @nist-ai-100-4.],
+      [Scarsa: una videochiamata in tempo reale non offre un contenuto da verificare a posteriori.],
+    )
+  },
   caption: [Limiti degli approcci al rilevamento. L'ultima colonna è una nostra valutazione, non un dato delle fonti.],
 )
 

@@ -26,16 +26,33 @@ Le vulnerabilità sfruttate sono di tre tipi:
 Riteniamo che la probabilità di attacchi di questo tipo sia in crescita, perché gli strumenti sono diventati più accessibili: secondo il direttore informatico di Arup, un deepfake di sé stesso in tempo reale si ottiene in circa 45 minuti con software open source @wef-arup-2025. L'impatto di un singolo episodio riuscito può essere molto alto, come mostrano i circa 200 milioni di dollari di Hong Kong sottratti ad Arup @cnn-arup-2024. La combinazione rende il rischio prioritario per le organizzazioni che autorizzano pagamenti a distanza. La tabella collega gli elementi descritti.
 
 #figure(
-  { set par(justify: false); set text(size: 8.5pt, hyphenate: false); table(
-    columns: (22%, 24%, 30%, 24%),
-    align: left,
-    inset: 4pt,
-    stroke: (x, y) => (bottom: 0.5pt + luma(195)),
-    table.header([*Asset*], [*Minaccia*], [*Vulnerabilità*], [*Impatto*]),
-    [Fondi aziendali], [Bonifici indotti con l'inganno], [Bonifici eseguiti prima di un riscontro indipendente], [Perdita economica diretta],
-    [Processo di autorizzazione], [Richiesta falsa presentata come legittima], [E-mail, video e chat presi come conferme reciproche], [Pagamenti non voluti dall'azienda],
-    [Fiducia nell'identità dei colleghi], [Impersonificazione con voce e volto sintetici], [Volto e voce trattati come prova di identità], [Sfiducia nelle comunicazioni a distanza],
-    [Reputazione e rapporti con i clienti], [Divulgazione pubblica della frode], [Dipendenza dalla fiducia di clienti e partner], [Danno di immagine],
-  ) },
+  {
+    set par(justify: false)
+    set text(size: 8.5pt, hyphenate: false)
+    table(
+      columns: (22%, 24%, 30%, 24%),
+      align: left,
+      table.header([*Asset*], [*Minaccia*], [*Vulnerabilità*], [*Impatto*]),
+      [Fondi aziendali],
+      [Bonifici indotti con l'inganno],
+      [Bonifici eseguiti prima di un riscontro indipendente],
+      [Perdita economica diretta],
+
+      [Processo di autorizzazione],
+      [Richiesta falsa presentata come legittima],
+      [E-mail, video e chat presi come conferme reciproche],
+      [Pagamenti non voluti dall'azienda],
+
+      [Fiducia nell'identità dei colleghi],
+      [Impersonificazione con voce e volto sintetici],
+      [Volto e voce trattati come prova di identità],
+      [Sfiducia nelle comunicazioni a distanza],
+
+      [Reputazione e rapporti con i clienti],
+      [Divulgazione pubblica della frode],
+      [Dipendenza dalla fiducia di clienti e partner],
+      [Danno di immagine],
+    )
+  },
   caption: [Sintesi del rischio: asset, minaccia, vulnerabilità e impatto. Valutazione nostra basata sul caso Arup.],
 )

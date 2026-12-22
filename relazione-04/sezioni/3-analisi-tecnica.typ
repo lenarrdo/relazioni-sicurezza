@@ -10,13 +10,18 @@ La risposta del governo di Hong Kong al Consiglio legislativo ricostruisce l'epi
   table(
     columns: (28%, 72%),
     align: left,
-    inset: 5pt,
-    stroke: (x, y) => (bottom: 0.5pt + luma(195)),
     table.header([*Fase*], [*Ricostruzione della polizia*]),
-    [Preparazione], [Secondo gli investigatori, i truffatori avrebbero usato filmati e registrazioni vocali del dirigente disponibili online.],
-    [E-mail], [Il falso direttore finanziario della sede britannica invita il dipendente a una riunione di gruppo per discutere operazioni riservate.],
-    [Videoconferenza], [Il dipendente riceve le prime istruzioni. Il filmato è preregistrato e manca uno scambio effettivo con gli interlocutori.],
-    [Chat e bonifici], [Il truffatore chiude la riunione con un pretesto e prosegue in chat. Il dipendente autorizza trasferimenti verso cinque conti locali per circa 200 milioni di dollari di Hong Kong.],
+    [Preparazione],
+    [Secondo gli investigatori, i truffatori avrebbero usato filmati e registrazioni vocali del dirigente disponibili online.],
+
+    [E-mail],
+    [Il falso direttore finanziario della sede britannica invita il dipendente a una riunione di gruppo per discutere operazioni riservate.],
+
+    [Videoconferenza],
+    [Il dipendente riceve le prime istruzioni. Il filmato è preregistrato e manca uno scambio effettivo con gli interlocutori.],
+
+    [Chat e bonifici],
+    [Il truffatore chiude la riunione con un pretesto e prosegue in chat. Il dipendente autorizza trasferimenti verso cinque conti locali per circa 200 milioni di dollari di Hong Kong.],
   ),
   caption: [Fasi della frode ricostruite sulla base della risposta del governo di Hong Kong del 26 giugno 2024 @hk-legco-2024.],
 )
