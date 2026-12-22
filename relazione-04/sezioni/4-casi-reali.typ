@@ -1,14 +1,10 @@
 = Casi reali ed esempi noti <sez:c-casi-reali>
 
-== Caso centrale: Arup (Hong Kong, gennaio 2024)
-
-All'inizio di febbraio 2024 la polizia di Hong Kong ha descritto la frode senza nominare l'azienda. Un dipendente del reparto finanziario aveva inizialmente sospettato che l'e-mail ricevuta fosse un tentativo di phishing. I dubbi sono caduti durante la videoconferenza, in cui i partecipanti erano deepfake di colleghi che la vittima conosceva. La frode è emersa quando il dipendente ha contattato la sede centrale, ma solo dopo aver trasferito circa 200 milioni di dollari di Hong Kong @cnn-hk-2024. A maggio Arup ha confermato di essere la vittima, dichiarando che erano state usate voci e immagini false e che nessun sistema interno era stato compromesso @cnn-arup-2024.
+Il caso Arup, analizzato nelle sezioni precedenti, viene qui confrontato con episodi simili, riusciti e sventati, per capire quale contributo abbiano dato deepfake sempre più avanzati e quali controlli abbiano fermato l'attacco.
 
 == Un precedente solo vocale (Emirati Arabi Uniti, 2020)
 
-Nel gennaio 2020 il direttore di filiale di un'azienda degli Emirati Arabi Uniti ha ricevuto una telefonata da una voce che sembrava quella di un dirigente che conosceva. La voce, generata con una rete neurale specializzata, annunciava un'acquisizione. Alcune e-mail, apparentemente inviate dallo stesso dirigente e da un avvocato statunitense incaricato di coordinare l'operazione, confermavano la richiesta. Il dipendente ha così autorizzato trasferimenti per circa 35 milioni di dollari statunitensi verso conti in diversi Paesi. Secondo la richiesta di assistenza presentata dagli inquirenti a un tribunale federale statunitense, lo schema coinvolgeva almeno 17 persone @darkreading-uae-2021.
-
-Come nel caso Arup, la voce sintetica non ha agito da sola: ha reso credibile una richiesta già preparata via e-mail. In quattro anni lo scenario è passato da una sola voce al telefono a una riunione video con più partecipanti falsi. Secondo il direttore informatico di Arup, oggi un deepfake di sé stesso in tempo reale si ottiene in circa 45 minuti con software open source @wef-arup-2025.
+Nel gennaio 2020 il direttore di filiale di un'azienda degli Emirati Arabi Uniti ha ricevuto una telefonata da una voce che sembrava quella di un dirigente che conosceva. La voce, generata con una rete neurale specializzata, annunciava un'acquisizione. Alcune e-mail, apparentemente inviate dallo stesso dirigente e da un avvocato statunitense incaricato di coordinare l'operazione, confermavano la richiesta. Il dipendente ha così autorizzato trasferimenti per circa 35 milioni di dollari statunitensi verso conti in diversi Paesi. Secondo la richiesta di assistenza presentata dagli inquirenti a un tribunale federale statunitense, lo schema coinvolgeva almeno 17 persone @darkreading-uae-2021. Come nel caso Arup, la voce sintetica non ha agito da sola: ha reso credibile una richiesta già preparata via e-mail.
 
 == Tentativi falliti: WPP e Ferrari (2024)
 
@@ -34,7 +30,7 @@ Successivamente, nel luglio 2024, un dirigente Ferrari ha ricevuto su WhatsApp, 
       [Telefono, #box[e-mail]],
       [Voce sintetica di un solo dirigente],
       [35 mln US\$ persi],
-      [Nessuno prima dei trasferimenti],
+      [Verifica solo a posteriori],
 
       [Arup, 2024],
       [#box[E-mail], video, chat],
@@ -43,7 +39,7 @@ Successivamente, nel luglio 2024, un dirigente Ferrari ha ricevuto su WhatsApp, 
       [Verifica solo a posteriori],
 
       [WPP, 2024],
-      [WhatsApp, Teams],
+      [WhatsApp, video],
       [Voce clonata, affiancata da video pubblici],
       [Sventato],
       [Vigilanza del destinatario],
@@ -58,4 +54,4 @@ Successivamente, nel luglio 2024, un dirigente Ferrari ha ricevuto su WhatsApp, 
   caption: [Confronto tra i casi discussi (importi approssimativi) @darkreading-uae-2021 @cnn-hk-2024 @cnn-arup-2024 @guardian-wpp-2024 @mit-smr-ferrari-2025.],
 )
 
-Nei casi recenti l'IA non introduce un nuovo tipo di attacco: abbassa il costo di rendere credibile un'identità e moltiplica i canali su cui il falso appare coerente. Nel caso Arup questo è bastato a superare il sospetto iniziale del dipendente. Nei casi sventati, invece, la difesa non è dipesa dal riconoscimento del falso a vista o a orecchio. Ha funzionato una verifica che l'IA non poteva aggirare: un segreto condiviso o un'anomalia nel processo.
+In questi moderni attacchi di social engineering basati su deepfake, l'IA non introduce un nuovo tipo di attacco: abbassa il costo di rendere credibile un'identità e moltiplica i canali su cui il falso appare coerente. Nei casi sventati, la difesa non è dipesa dal riconoscimento del falso a vista o a orecchio, ma si basava su un segreto condiviso o un'anomalia nel processo.

@@ -6,6 +6,8 @@ Nel caso Arup, la richiesta di trasferire denaro è passata attraverso tre canal
 
 La risposta del governo di Hong Kong al Consiglio legislativo ricostruisce l'episodio segnalato a fine gennaio 2024 senza indicare il nome dell'azienda @hk-legco-2024. Il direttore informatico di Arup, Rob Greig, ha poi discusso pubblicamente la frode e ha precisato che i sistemi aziendali erano rimasti integri @wef-arup-2025.
 
+Secondo la polizia, il dipendente aveva inizialmente preso l'e-mail per un tentativo di phishing, perché parlava di un'operazione segreta. I dubbi sono caduti durante la videoconferenza, in cui i partecipanti sembravano colleghi che conosceva. La frode è emersa solo quando ha contattato la sede centrale, dopo aver già eseguito i bonifici @cnn-hk-2024.
+
 #figure(
   table(
     columns: (28%, 72%),

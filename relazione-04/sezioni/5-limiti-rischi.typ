@@ -22,7 +22,7 @@ La difesa più intuitiva è riconoscere il falso, ma nessun approccio basta da s
       ),
       [Riconoscimento umano],
       [Falsi parlati individuati solo nel 73% dei casi, pur sapendo di ascoltarne; mostrare esempi migliora poco @mai-2023.],
-      [Bassa: la videoconferenza ha fatto cadere i sospetti iniziali (@sez:c-casi-reali) e un dipendente sotto pressione parte da condizioni peggiori.],
+      [Bassa: la videoconferenza ha fatto cadere i sospetti iniziali (@sez:b-analisi-tecnica) e un dipendente sotto pressione parte da condizioni peggiori.],
 
       [Rilevatori automatici],
       [Gioco del gatto e del topo; spesso efficaci solo su specifici generatori @nist-ai-100-4; classificano male dati fuori dal loro dominio @mai-2023.],
