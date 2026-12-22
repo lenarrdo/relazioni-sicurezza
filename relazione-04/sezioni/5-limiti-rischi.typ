@@ -4,11 +4,11 @@
 
 La perdita diretta è di circa 25 milioni di dollari statunitensi, ma Arup ha dichiarato che la stabilità finanziaria e le attività dell'azienda non sono state intaccate @cnn-arup-2024. Gli altri impatti sono più difficili da misurare: l'esposizione pubblica del caso, i rapporti con i clienti e la fiducia tra colleghi, che dopo un episodio simile possono dubitare di ogni richiesta ricevuta in videochiamata.
 
-C'è poi un rischio organizzativo. Chi ha eseguito i bonifici è il bersaglio più visibile, ma i pagamenti sono partiti prima di un riscontro con la sede centrale (@sez:casi-reali). Le informazioni pubbliche non permettono di stabilire quali controlli fossero previsti (@sez:analisi-tecnica). Attribuire l'episodio al singolo dipendente nasconderebbe l'eventuale difetto del processo e scoraggerebbe le segnalazioni di futuri tentativi sospetti.
+C'è poi un rischio organizzativo: chi ha eseguito i bonifici è il bersaglio più visibile, ma i pagamenti sono partiti prima di un riscontro con la sede centrale. Attribuire l'episodio al singolo dipendente nasconderebbe l'eventuale difetto del processo e scoraggerebbe le segnalazioni di futuri tentativi sospetti.
 
 == Limiti del rilevamento dei deepfake
 
-La difesa più intuitiva è riconoscere il falso, ma nessun approccio basta da solo. Per le persone, uno studio dell'University College London (Mai et al.) ha fatto ascoltare a 529 partecipanti audio autentico e sintetico, in inglese e in mandarino, chiedendo di individuare i falsi @mai-2023. La tabella riassume i risultati di questo studio e i limiti degli altri due approcci.
+La difesa più intuitiva è riconoscere il falso, ma nessun approccio basta da solo. La tabella riassume uno studio su 529 ascoltatori di audio autentico e sintetico (Mai et al.) @mai-2023 e i limiti di rilevatori automatici e strumenti di provenienza.
 
 #figure(
   {
@@ -21,8 +21,8 @@ La difesa più intuitiva è riconoscere il falso, ma nessun approccio basta da s
         [*Approccio*], [*Limite principale*], [*Utilità nel caso Arup*]
       ),
       [Riconoscimento umano],
-      [Falsi parlati individuati solo nel 73% dei casi; mostrare esempi migliora poco @mai-2023.],
-      [Bassa: la videoconferenza ha fatto cadere i sospetti iniziali (@sez:casi-reali).],
+      [Falsi parlati individuati solo nel 73% dei casi, pur sapendo di ascoltarne; mostrare esempi migliora poco @mai-2023.],
+      [Bassa: la videoconferenza ha fatto cadere i sospetti iniziali (@sez:casi-reali) e un dipendente sotto pressione parte da condizioni peggiori.],
 
       [Rilevatori automatici],
       [Gioco del gatto e del topo; spesso efficaci solo su specifici generatori @nist-ai-100-4; classificano male dati fuori dal loro dominio @mai-2023.],
@@ -36,11 +36,9 @@ La difesa più intuitiva è riconoscere il falso, ma nessun approccio basta da s
   caption: [Limiti degli approcci al rilevamento. L'ultima colonna è una nostra valutazione, non un dato delle fonti.],
 )
 
-Nell'esperimento i partecipanti sapevano che avrebbero ascoltato dei falsi, mentre un dipendente sotto pressione parte da una condizione peggiore @mai-2023.
-
 == Trade-off organizzativi
 
-Le contromisure hanno un prezzo. Una verifica fuori banda su ogni pagamento rallenta le operazioni e può risultare eccessiva per gli importi modesti, ma una soglia fissa sarebbe nota agli attaccanti, che potrebbero frazionare le richieste. Il lavoro da remoto rende le riunioni virtuali indispensabili, ma elimina la possibilità di riconoscere di persona un collega. Ridurre la presenza pubblica dei dirigenti (video, interviste, interventi pubblici) priverebbe gli attaccanti del materiale di partenza @hk-legco-2024, ma contrasta con le esigenze di comunicazione e di reputazione dell'azienda. Infine, una cultura che tratta come sospetta ogni richiesta del vertice va bilanciata con la necessità di decidere in fretta.
+Le contromisure hanno un prezzo. Una verifica fuori banda su ogni pagamento rallenta le operazioni, ma una soglia fissa sarebbe nota agli attaccanti, che potrebbero frazionare le richieste. Ridurre la presenza pubblica dei dirigenti priverebbe gli attaccanti del materiale di partenza @hk-legco-2024, ma contrasta con le esigenze di comunicazione dell'azienda. Infine, trattare come sospetta ogni richiesta del vertice va bilanciato con la necessità di decidere in fretta.
 
 // Costi delle misure (sezione 6).
 /*#figure(
